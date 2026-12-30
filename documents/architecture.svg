@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">Inter-operator bandwidth sharing for real-time video</title>
+<desc id="desc">The simulator replays matched traffic and wireless channels across independent policy runs. In a paid example B supplies eight slots to A in region one and later buys six slots from C in region two. Payments flow opposite to the timeslots. The joint IEEE policy, voluntary sharing and paid sharing are evaluated for video quality, participation and fairness.</desc>
+<style>text{font-family:DejaVu Sans,sans-serif}</style>
+<defs>
+<marker id="arrow0" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#122f49"/></marker>
+<marker id="arrow1" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#205fc4"/></marker>
+<marker id="arrow2" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#007461"/></marker>
+<marker id="arrow3" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a85214"/></marker>
+<marker id="arrow4" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#405f77"/></marker>
+</defs>
+<rect x="0" y="0" width="1920" height="1080" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g id="heading">
+<text x="38" y="61" font-size="36" fill="#122f49" font-weight="700" text-anchor="start">Inter-operator bandwidth sharing for real-time video</text>
+<path d="M1140 48h43" fill="none" stroke="#205fc4" stroke-width="3" stroke-linejoin="round"/>
+<text x="1194" y="55" font-size="20" fill="#205fc4" font-weight="700" text-anchor="start">Timeslots</text>
+<path d="M1335 48h43" fill="none" stroke="#a85214" stroke-width="3" stroke-linejoin="round"/>
+<text x="1389" y="55" font-size="20" fill="#a85214" font-weight="700" text-anchor="start">Credits</text>
+<path d="M1500 48h43" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="1554" y="55" font-size="20" fill="#007461" font-weight="700" text-anchor="start">Control</text>
+<path d="M1675 48h43" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round"/>
+<text x="1729" y="55" font-size="20" fill="#405f77" font-weight="700" text-anchor="start">Telemetry</text>
+</g>
+<g id="simulation-engine">
+<rect x="36" y="95" width="1848" height="125" rx="14" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="62" y="149" font-size="24" fill="#8be3d1" font-weight="700" text-anchor="start">PYTHON</text>
+<text x="62" y="181" font-size="20" fill="#ffffff" font-weight="400" text-anchor="start">Wireless simulator</text>
+<rect x="281" y="129" width="286" height="56" rx="10" fill="#234761" stroke="#53718a" stroke-width="2"/>
+<text x="424" y="164" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">Scenario and seed</text>
+<path d="M424 185V203" fill="none" stroke="#92c5de" stroke-width="2" stroke-linejoin="round"/>
+<rect x="597" y="129" width="286" height="56" rx="10" fill="#234761" stroke="#53718a" stroke-width="2"/>
+<text x="740" y="164" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">Packet arrivals</text>
+<path d="M740 185V203" fill="none" stroke="#92c5de" stroke-width="2" stroke-linejoin="round"/>
+<rect x="913" y="129" width="286" height="56" rx="10" fill="#234761" stroke="#53718a" stroke-width="2"/>
+<text x="1056" y="164" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">Channel capacities</text>
+<path d="M1056 185V203" fill="none" stroke="#92c5de" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1229" y="129" width="286" height="56" rx="10" fill="#234761" stroke="#53718a" stroke-width="2"/>
+<text x="1372" y="164" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">Regional budgets</text>
+<path d="M1372 185V203" fill="none" stroke="#92c5de" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1545" y="129" width="286" height="56" rx="10" fill="#234761" stroke="#53718a" stroke-width="2"/>
+<text x="1688" y="164" font-size="20" fill="#ffffff" font-weight="700" text-anchor="middle">Policy selector</text>
+<path d="M1688 185V203" fill="none" stroke="#92c5de" stroke-width="2" stroke-linejoin="round"/>
+<path d="M424 203H1688" fill="none" stroke="#92c5de" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<g id="wireless-network">
+<rect x="36" y="259" width="716" height="587" rx="14" fill="#eff5fb" stroke="#cedeea" stroke-width="2"/>
+<path d="M424 220V258" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<text x="60" y="301" font-size="26" fill="#122f49" font-weight="700" text-anchor="start">Wireless network</text>
+<text x="722" y="300" font-size="19" fill="#405f77" font-weight="400" text-anchor="end">Paid sharing example</text>
+<g id="region-1">
+<rect x="60" y="327" width="668" height="200" rx="12" fill="#ffffff" stroke="#ccdeed" stroke-width="2"/>
+<rect x="80" y="343" width="134" height="37" rx="7" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="147" y="368" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Region 1</text>
+<text x="232" y="368" font-size="19" fill="#405f77" font-weight="400" text-anchor="start">Period 1</text>
+<rect x="81" y="398" width="198" height="65" rx="10" fill="#eff5fb" stroke="#74a1c9" stroke-width="2"/>
+<text x="180" y="438" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">Operator B</text>
+<path d="M180 463v14" fill="none" stroke="#205fc4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="95" y="477" width="170" height="36" rx="7" fill="#ffffff" stroke="#b4c8d9" stroke-width="2"/>
+<text x="180" y="502" font-size="18" fill="#122f49" font-weight="400" text-anchor="middle">Video clients</text>
+<rect x="509" y="398" width="198" height="65" rx="10" fill="#eff5fb" stroke="#74a1c9" stroke-width="2"/>
+<text x="608" y="438" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">Operator A</text>
+<path d="M608 463v14" fill="none" stroke="#205fc4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="523" y="477" width="170" height="36" rx="7" fill="#ffffff" stroke="#b4c8d9" stroke-width="2"/>
+<text x="608" y="502" font-size="18" fill="#122f49" font-weight="400" text-anchor="middle">Video clients</text>
+<text x="394" y="404" font-size="19" fill="#205fc4" font-weight="700" text-anchor="middle">8 timeslots</text>
+<path d="M280 416H507" fill="none" stroke="#205fc4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M508 446H281" fill="none" stroke="#a85214" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow3)"/>
+<text x="394" y="472" font-size="19" fill="#a85214" font-weight="700" text-anchor="middle">8 credits</text>
+</g>
+<g id="region-2">
+<rect x="60" y="545" width="668" height="200" rx="12" fill="#ffffff" stroke="#ccdeed" stroke-width="2"/>
+<rect x="80" y="561" width="134" height="37" rx="7" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="147" y="586" font-size="19" fill="#ffffff" font-weight="700" text-anchor="middle">Region 2</text>
+<text x="232" y="586" font-size="19" fill="#405f77" font-weight="400" text-anchor="start">Period 2</text>
+<rect x="81" y="616" width="198" height="65" rx="10" fill="#eff5fb" stroke="#74a1c9" stroke-width="2"/>
+<text x="180" y="656" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">Operator C</text>
+<path d="M180 681v14" fill="none" stroke="#205fc4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="95" y="695" width="170" height="36" rx="7" fill="#ffffff" stroke="#b4c8d9" stroke-width="2"/>
+<text x="180" y="720" font-size="18" fill="#122f49" font-weight="400" text-anchor="middle">Video clients</text>
+<rect x="509" y="616" width="198" height="65" rx="10" fill="#eff5fb" stroke="#74a1c9" stroke-width="2"/>
+<text x="608" y="656" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">Operator B</text>
+<path d="M608 681v14" fill="none" stroke="#205fc4" stroke-width="2" stroke-linejoin="round"/>
+<rect x="523" y="695" width="170" height="36" rx="7" fill="#ffffff" stroke="#b4c8d9" stroke-width="2"/>
+<text x="608" y="720" font-size="18" fill="#122f49" font-weight="400" text-anchor="middle">Video clients</text>
+<text x="394" y="622" font-size="19" fill="#205fc4" font-weight="700" text-anchor="middle">6 timeslots</text>
+<path d="M280 634H507" fill="none" stroke="#205fc4" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M508 664H281" fill="none" stroke="#a85214" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow3)"/>
+<text x="394" y="690" font-size="19" fill="#a85214" font-weight="700" text-anchor="middle">6 credits</text>
+</g>
+<text x="394" y="798" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">B earns 8 credits from A, then pays C 6 credits.</text>
+<text x="394" y="827" font-size="19" fill="#405f77" font-weight="400" text-anchor="middle">Each transfer uses slots from its own region.</text>
+</g>
+<g id="controller">
+<rect x="794" y="259" width="1090" height="587" rx="14" fill="#f0f7f5" stroke="#bfded6" stroke-width="2"/>
+<path d="M1688 220V258" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<text x="822" y="301" font-size="26" fill="#122f49" font-weight="700" text-anchor="start">QoE-aware allocation controller</text>
+<text x="1855" y="300" font-size="19" fill="#405f77" font-weight="400" text-anchor="end">One policy per run</text>
+<rect x="824" y="326" width="1030" height="51" rx="10" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="1339" y="359" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Current arrivals, channel states, available slots and service debts</text>
+<path d="M752 351H823" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<g id="ieee-reference">
+<rect x="824" y="408" width="324" height="331" rx="11" fill="#e3edf5" stroke="none" stroke-width="2"/>
+<text x="986" y="445" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">IEEE reference</text>
+<path d="M986 377V407" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="840" y="465" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="986" y="496" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Client quality debt</text>
+<path d="M986 513v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="840" y="537" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="986" y="568" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Pairwise sharing debt</text>
+<path d="M986 585v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="840" y="609" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="986" y="640" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Joint optimization</text>
+<path d="M986 657v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="840" y="681" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="986" y="712" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Allocate timeslots</text>
+<path d="M986 739V769" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+</g>
+<g id="voluntary-sharing">
+<rect x="1177" y="408" width="324" height="331" rx="11" fill="#e3edf5" stroke="none" stroke-width="2"/>
+<text x="1339" y="445" font-size="21" fill="#122f49" font-weight="700" text-anchor="middle">Voluntary sharing</text>
+<path d="M1339 377V407" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1193" y="465" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="1339" y="496" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Local service targets</text>
+<path d="M1339 513v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1193" y="537" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="1339" y="568" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Eligible loan requests</text>
+<path d="M1339 585v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1193" y="609" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="1339" y="640" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Donor consent</text>
+<path d="M1339 657v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1193" y="681" width="292" height="48" rx="8" fill="#ffffff" stroke="#a4bed4" stroke-width="2"/>
+<text x="1339" y="712" font-size="18" fill="#122f49" font-weight="700" text-anchor="middle">Allocate agreed slots</text>
+<path d="M1339 739V769" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+</g>
+<g id="credit-extension">
+<rect x="1530" y="408" width="324" height="331" rx="11" fill="#e0efeb" stroke="none" stroke-width="2"/>
+<text x="1692" y="445" font-size="21" fill="#007461" font-weight="700" text-anchor="middle">Credit-based sharing</text>
+<path d="M1692 377V407" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1546" y="465" width="292" height="48" rx="8" fill="#ffffff" stroke="#8dc3b4" stroke-width="2"/>
+<text x="1692" y="496" font-size="18" fill="#007461" font-weight="700" text-anchor="middle">Donor consent and QoE</text>
+<path d="M1692 513v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1546" y="537" width="292" height="48" rx="8" fill="#ffffff" stroke="#8dc3b4" stroke-width="2"/>
+<text x="1692" y="568" font-size="18" fill="#007461" font-weight="700" text-anchor="middle">Reserve buyer funds</text>
+<path d="M1692 585v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1546" y="609" width="292" height="48" rx="8" fill="#ffffff" stroke="#8dc3b4" stroke-width="2"/>
+<text x="1692" y="640" font-size="18" fill="#007461" font-weight="700" text-anchor="middle">Allocate and verify slots</text>
+<path d="M1692 657v23" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+<rect x="1546" y="681" width="292" height="48" rx="8" fill="#ffffff" stroke="#8dc3b4" stroke-width="2"/>
+<text x="1692" y="712" font-size="18" fill="#007461" font-weight="700" text-anchor="middle">Settle credit ledger</text>
+<path d="M1692 739V769" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+</g>
+<rect x="824" y="770" width="1030" height="54" rx="10" fill="#ffffff" stroke="#8dc3b4" stroke-width="2"/>
+<text x="1339" y="805" font-size="20" fill="#007461" font-weight="700" text-anchor="middle">Measure video quality and timely delivery  •  Update debts for the next period</text>
+<path d="M1854 797H1869V351H1855" fill="none" stroke="#007461" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="8 6"/>
+</g>
+<g id="evaluation">
+<path d="M394 846V891" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M1339 846V891" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="36" y="892" width="1848" height="151" rx="14" fill="#edf2f7" stroke="none" stroke-width="2"/>
+<text x="60" y="931" font-size="23" fill="#122f49" font-weight="700" text-anchor="start">Experiment monitoring</text>
+<text x="1854" y="930" font-size="19" fill="#405f77" font-weight="400" text-anchor="end">Video QoE, deadline misses, participation and fairness</text>
+<rect x="62" y="952" width="328" height="60" rx="10" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="226" y="990" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Period traces</text>
+<path d="M390 982h38" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="429" y="952" width="328" height="60" rx="10" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="593" y="990" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Event collector</text>
+<path d="M757 982h38" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="796" y="952" width="328" height="60" rx="10" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="960" y="990" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Metric aggregation</text>
+<path d="M1124 982h38" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="1163" y="952" width="328" height="60" rx="10" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="1327" y="990" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Policy comparison</text>
+<path d="M1491 982h38" fill="none" stroke="#405f77" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="1530" y="952" width="328" height="60" rx="10" fill="#122f49" stroke="none" stroke-width="2"/>
+<text x="1694" y="990" font-size="21" fill="#ffffff" font-weight="700" text-anchor="middle">Dashboard &amp; reports</text>
+</g>
+</svg>
